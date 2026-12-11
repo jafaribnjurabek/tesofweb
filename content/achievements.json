@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "sdfsssssssssssss-yaqb",
+    "title": "sdfsssssssssssss",
+    "summary": "dddddddddddddddddddddddddddd",
+    "body": "dddddddddddddddddddddddddddddddddddddddd",
+    "date": "2026-12-11",
+    "category": "dddddddddddddddddd",
+    "organization": "ddddd",
+    "location": "ddddd",
+    "url": "",
+    "images": [
+      {
+        "src": "images/mxiyy8jxk1or-sertifikat-shablon-anovar-v2.jpg",
+        "caption": "",
+        "alt": "sdfsssssssssssss"
+      }
+    ],
+    "status": "published",
+    "order": 1,
+    "createdAt": "2026-12-11T12:35:25.522Z",
+    "updatedAt": "2026-12-11T12:35:25.522Z"
+  }
+]
