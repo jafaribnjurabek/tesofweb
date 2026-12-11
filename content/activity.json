@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "sdfsdfsdfsdfsdfsdfs-xoac",
+    "title": "sdfsdfsdfsdfsdfsdfs",
+    "summary": "fsfsdfsd",
+    "body": "fsdfsdfsdfsdfsdfsd",
+    "date": "2026-12-11",
+    "category": "dfsdfsdfsdfsdfsdfsd",
+    "organization": "",
+    "location": "",
+    "url": "",
+    "images": [
+      {
+        "src": "images/mxiyxlzfabpi-axatov-jurabek-samatovich-mehnat.jpg",
+        "caption": "",
+        "alt": "sdfsdfsdfsdfsdfsdfs"
+      }
+    ],
+    "status": "published",
+    "order": 1,
+    "createdAt": "2026-12-11T12:34:56.436Z",
+    "updatedAt": "2026-12-11T12:34:56.436Z"
+  }
+]
