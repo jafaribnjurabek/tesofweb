@@ -16,9 +16,15 @@ a{color:inherit}img{max-width:100%;height:auto}
 .bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:left;z-index:60}
 main{outline:none;display:block;padding-bottom:5rem}
 .hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px)}
-.hb{display:flex;align-items:center;gap:.8rem;padding:1.1rem 0}
-.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.3rem;text-decoration:none;margin-right:auto;letter-spacing:-.02em}
+/* Sarlavha qatori uch ustunga boʻlinadi: chapda ism, oʻrtada menyu, oʻngda
+   tugmalar. Shunda menyu butun kenglikni egallamaydi va ism bilan qoʻshilib
+   ketmaydi. */
+.hb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:1rem;padding:1.1rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.ha{display:flex;align-items:center;gap:.7rem;justify-self:end}
 nav{display:flex;gap:2rem}nav a{text-decoration:none;font-size:1.02rem;padding:.2rem 0 .35rem}
+.hd nav{gap:1.5rem;justify-content:center}
+/* Qidiruv tugmasi faqat lupa belgisi boʻlib turadi (uslubi pastda, .btn.sbtn). */
 /* Menyuda 7 ta havola bor: oʻrta kenglikdagi ekranlarda ular bir qatorga sigishi uchun
    oraliq biroz kichraytiriladi (pastda 1100px dan tor ekranda menyu yashiriladi). */
 @media (max-width:1320px){.hd nav{gap:1.25rem}.hd nav a{font-size:.96rem}}
@@ -29,6 +35,12 @@ nav{display:flex;gap:2rem}nav a{text-decoration:none;font-size:1.02rem;padding:.
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.4rem;padding:.7rem 1.9rem;border-radius:14px;border:1px solid var(--bb);background:var(--bb);color:var(--bt);font:500 1.05rem var(--ui);text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--sh)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--bd)}.btn.sm{min-height:2.8rem;padding:.4rem 1.2rem;font-size:.98rem}
+/* Qidiruv tugmasi faqat lupa belgisi boʻlib turadi: yozuv ekranda koʻrinmaydi,
+   lekin ekran oʻquvchi uchun aria-label va yashirin matn qoladi. */
+.btn.sbtn{width:2.8rem;height:2.8rem;min-height:0;padding:0;border-radius:50%;justify-content:center;background:var(--cd);color:var(--ink);border:1px solid var(--bd);font-size:0}
+.btn.sbtn:hover{background:var(--acc);color:#191A23;transform:none;box-shadow:none}
+.btn.sbtn .i{width:1.25rem;height:1.25rem}
+.btn.sbtn .sbl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .hl{display:inline-block;background:var(--acc);color:#191A23;padding:0 .5rem;border-radius:8px}
 h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.025em;margin:0}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.5rem 0 2.5rem}
@@ -110,8 +122,8 @@ footer{padding:0}.ft{background:var(--dk);color:#fff;border-radius:var(--r) var(
 @media (max-width:1000px){.hero{grid-template-columns:1fr;padding-top:2rem}.il{max-height:20rem}.pgrid{grid-template-columns:1fr 1fr}.poem,.ab{grid-template-columns:1fr}.sh{flex-direction:column;align-items:flex-start;gap:1rem}}
 /* 1000px dan tor ekranda menyu tugma orqasiga yashiriladi:
    shunda sarlavha va menyu bir qatorga sigʻmay, sahifa yon tomonga surilmaydi. */
-@media (max-width:1099px){.hd nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.2rem;padding:.8rem 20px 1.2rem;background:var(--bg);border-bottom:1px solid var(--ln)}
-.hd[data-open] nav{display:flex}.hd nav a{padding:.7rem 0}#mb{display:grid}.sbtn{display:none}.theme{margin-left:auto}}
+@media (max-width:1099px){.hb{grid-template-columns:minmax(0,1fr) auto}.hd nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.2rem;padding:.8rem 20px 1.2rem;background:var(--bg);border-bottom:1px solid var(--ln)}
+.hd[data-open] nav{display:flex}.hd nav a{padding:.7rem 0}#mb{display:grid}.sbtn{display:none}}
 @media (max-width:700px){:root{--r:28px}body{font-size:1rem}.sg,.pgrid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.sc{padding:1.5rem;min-height:13rem}.lb{font-size:1.35rem}
 .pc{--pcr:24px}.pc-in{padding:1.2rem 1.4rem 1.5rem}
 section.s{margin-top:4rem}.dk{padding:1.8rem}.dc,.dc:first-child{padding:1.4rem 0;border-left:0;border-top:1px solid #B9FF66}.dc:first-child{border-top:0;padding-top:0}.pager{grid-template-columns:1fr}.pager a.r{text-align:left}
